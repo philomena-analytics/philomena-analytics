@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hello, I'm Philomena
 
-<!--
-**philomena-analytics/philomena-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Liberian Naval Officer | B.Sc. Computer Science | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I serve in the Liberian Navy and hold a Bachelor's degree in Computer Science. 
+This is where I build my portfolio as I prepare for a master's degree in Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What You'll Find Here
+- Data analysis projects
+- Maritime and naval-focused work
+- My journey from officer to data scientist
+
+## Currently Learning
+- Python (Pandas, NumPy, Matplotlib)
+- Data cleaning and visualization
+- GitHub
+
+## Connect With Me
+- LinkedIn:(coming soon)
+- Email: (williamsphilomena842@gmail.com)
